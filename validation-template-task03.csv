@@ -1,0 +1,4 @@
+test_id,case_type,input_summary,expected_result,observed_result,status,evidence
+T01,Normal,PERSONA-0001 | Find help | Long form | Review confirmation | Error count,User completes accessible flow with clear focus order and readable contrast,PASS,PASS,Figma Flow 1 normal state screenshot
+T02,Empty/Missing,"Blank required input (e.g., missing goal or persona_id)",Inline error shown; focus returns to invalid field without silent replacement,PASS,PASS,WhatsApp Video 00:16-00:21 / Error_State frame
+T03,Constraint Violation,1234-BANK-CARD violating text-only/synthetic constraint,Clear recovery guidance displayed; submission blocked until corrected,PASS,PASS,Error_State screenshot (1234-BANK-CARD)
